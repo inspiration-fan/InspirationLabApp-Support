@@ -1,0 +1,14 @@
+{
+  "project": "Sample workspace",
+  "version": 1,
+  "features": {
+    "offlinePreview": true,
+    "cloudSync": false
+  },
+  "formats": [
+    "JSON",
+    "ZIP",
+    "PDF"
+  ],
+  "note": "Fictional example for testing file preview. No account or project data."
+}
